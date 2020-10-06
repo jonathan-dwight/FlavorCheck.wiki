@@ -21,7 +21,7 @@ FlavorCheck, an Untappd Clone, is a social networking application that allows it
    * Logged in users can leave likes/comments on burgers that have been uploaded
    * Logged in users can checkin where the user is eating the burger at
 
-## 5. **Profile**
+## 6. **Profile**
    * Displays user's activity and total number of post
    * Show number of friends
    * Show wishlist of burgers
