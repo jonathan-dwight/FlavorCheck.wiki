@@ -45,7 +45,7 @@
 * index on `burger_id`
 * index on `commenter_id`
 
-## Likers
+## likers
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -58,3 +58,17 @@
 * `liker_id` references `users`
 * `burger_id` references `burger`
 * index on `[:burger_id, user_id], unique: true`
+
+## friends
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| friender_id | integer   | not null, indexed, foreign key |
+| friendee_id | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `friender_id` references `users`
+* `friendee_id` references `users`
+* index on `[:friender_id, friendee_id], unique: true`
