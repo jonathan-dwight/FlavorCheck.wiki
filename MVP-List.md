@@ -10,16 +10,18 @@ FlavorCheck, an Untappd Clone, is a social networking application that allows it
    * Users can't use certain features without logging in (adding burger, leave ratings/reviews, and share check-ins)
 
 ## 3. **Burger CRUD**
-   * Logged in users can upload pictures of burgers
-   * Users can view burgers and Flavortown (global activity page)
-   * Users can view activity of friends
+   * Logged in users can upload pictures and descriptions of burgers
    * Logged in users can edit/delete post of burgers
 
-## 3. **Checkins / Likes / Comments**
+## 4. **View Page**
+   * Users can go to Flavortown tab to view global activity page
+   * Homepage for user will show friends activity and a mini-profile of user
+
+## 5. **Checkins / Likes / Comments**
    * Logged in users can leave likes/comments on burgers that have been uploaded
    * Logged in users can checkin where the user is eating the burger at
 
-## 4. **Profile**
+## 5. **Profile**
    * Displays user's activity and total number of post
    * Show number of friends
    * Show wishlist of burgers
