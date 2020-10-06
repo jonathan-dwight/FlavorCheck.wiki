@@ -28,3 +28,33 @@
 
 * index on `author_id`
 * `author_id` references `users`
+
+## comments
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| comment      | string    | not null                       |
+| burger_id    | integer   | not null, indexed, foreign_key |
+| commenter_id | integer   | not null, indexed, foreign_key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* `burger_id` references `burgers`
+* `commenter_id` references `users`
+* index on `burger_id`
+* index on `commenter_id`
+
+## Likers
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| liker_id    | integer   | not null, indexed, foreign key |
+| burger_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* `liker_id` references `users`
+* `burger_id` references `burger`
+* index on `[:burger_id, user_id], unique: true`
