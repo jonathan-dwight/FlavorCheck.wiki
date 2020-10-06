@@ -28,7 +28,7 @@
 
 * index on `author_id`
 * `author_id` references `users`
-_have to figure out how to store optional picture_
+* _have to figure out how to store optional picture_
 
 ## comments
 
