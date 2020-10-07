@@ -9,7 +9,7 @@
                 rating: 3,
                 description: "The best cheap burger",
                 location: "McDonalds",
-                author_id: "14",
+                authorId: "14",
             },
             2: {
                 id: 2,
@@ -18,7 +18,7 @@
                 rating: 4,
                 description: "It's LIT!!",
                 location: "McDonalds",
-                author_id: "12",
+                authorId: "12",
             },
             3: {
                 id: 3,
@@ -27,7 +27,7 @@
                 rating: 3,
                 description: "Welcome to Good Burger, Home of the Good Burger",
                 location: "GoodBurger",
-                author_id: "13"
+                authorId: "13"
             }
          },
         users: {
@@ -51,28 +51,28 @@
             1: {
                 id: 1,
                 comment: "IT WAS LIT!!",
-                user_id: 24,
-                burger_id: 2
+                userId: 24,
+                burgerId: 2
             }
             2: {
                 id: 2,
                 comment: "Not that good of a burger....",
-                user_id: 12,
-                burger_id: 3
+                userId: 12,
+                burgerId: 3
             }
         },
         likes: {
             1: {
                 id: 1,
-                liker_id: 25,
-                burger_id: 1
+                likerId: 25,
+                burgerId: 1
             }
         },
         friends: {
             1: {
                 id: 1,
-                friender_id: 12,
-                friendee_id: 24
+                frienderId: 12,
+                friendeeId: 24
             }
         },
         ui: {
