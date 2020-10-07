@@ -28,7 +28,7 @@
 
 * index on `author_id`
 * `author_id` references `users`
-* rating inclusion is between 0 - 5
+* rating `inclusion: {1,2,3,4,5}`
 * _have to figure out how to store optional picture_
 
 ## comments
