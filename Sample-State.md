@@ -52,7 +52,7 @@
                 id: 1,
                 comment: "IT WAS LIT!!",
                 user_id: 24,
-                burger_id: 2,
+                burger_id: 2
             }
             2: {
                 id: 2,
