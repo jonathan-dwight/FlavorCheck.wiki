@@ -28,6 +28,7 @@
 
 * index on `author_id`
 * `author_id` references `users`
+* rating inclusion is between 0 - 5
 * _have to figure out how to store optional picture_
 
 ## comments
@@ -46,7 +47,7 @@
 * index on `burger_id`
 * index on `commenter_id`
 
-## likers
+## likes
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
