@@ -61,16 +61,16 @@
 * `burger_id` references `burger`
 * index on `[:burger_id, user_id], unique: true`
 
-## friends
+## followers
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| friender_id | integer   | not null, indexed, foreign key |
-| friendee_id | integer   | not null, indexed, foreign key |
+| follower_id | integer   | not null, indexed, foreign key |
+| followee_id | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* `friender_id` references `users`
-* `friendee_id` references `users`
+* `follower_id` references `users`
+* `followee_id` references `users`
 * index on `[:friender_id, friendee_id], unique: true`
