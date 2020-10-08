@@ -75,10 +75,8 @@
                 friendeeId: 24
             }
         }
-    }
-   ui: {
-        loading: true / false
     },
+   ui: { loading: true / false},
    errors: {
         login: ["Incorrect username/password combination"],
     },
