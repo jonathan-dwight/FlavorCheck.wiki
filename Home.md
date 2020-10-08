@@ -7,5 +7,5 @@ FlavorCheck Live
 * [MVP List](https://github.com/jonathan-dwight/FlavorCheck/wiki/MVP-List)
 * [Schema](https://github.com/jonathan-dwight/FlavorCheck/wiki/Postgres-Database-Schema)
 * [Sample State](https://github.com/jonathan-dwight/FlavorCheck/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend routes and components](https://github.com/jonathan-dwight/FlavorCheck/wiki/Sample-State)
 * [Backend routes](https://github.com/jonathan-dwight/FlavorCheck/wiki/Backend-Routes)
