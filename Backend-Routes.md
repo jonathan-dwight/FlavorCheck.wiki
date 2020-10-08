@@ -23,8 +23,8 @@
 ### `Comments`
 * `GET /api/burgers/:burger_id/comments` - retrieves all comments for specific burger
 * `POST /api/burgers/:burger_id/comments` - post comment on specific burger
-* `PATCH /api/burgers/:burger_id/comments` - edit comment on specific burger
-* `DELETE /api/burgers/:burger_id/comments` - delete comment on specific burger
+* `PATCH /api/burgers/:burger_id/comments/:id` - edit comment on specific burger
+* `DELETE /api/burgers/:burger_id/comments/:id` - delete comment on specific burger
 
 ### `Likes`
 * `POST /api/burgers/:burger_id/likes` - log out 
