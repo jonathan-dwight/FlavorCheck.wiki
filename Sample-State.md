@@ -68,11 +68,11 @@
                 burgerId: 1
             }
         },
-        friends: {
+        followers: {
             1: {
                 id: 1,
-                frienderId: 12,
-                friendeeId: 24
+                followerId: 12,
+                followeeId: 24
             }
         }
     },
