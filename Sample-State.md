@@ -74,13 +74,13 @@
                 frienderId: 12,
                 friendeeId: 24
             }
-        },
-        ui: {
-            loading: true / false
-        },
-        errors: {
-            login: ["Incorrect username/password combination"],
-        },
-        session: { currentUserId: 12 }
+        }
     }
+   ui: {
+        loading: true / false
+    },
+   errors: {
+        login: ["Incorrect username/password combination"],
+    },
+   session: { currentUserId: 12 }
 }
