@@ -30,6 +30,6 @@
 * `POST /api/burgers/:burger_id/likes` - add a like
 * `DELETE /api/burgers/:burger_id/likes` - remove a like
 
-NOTE: like does not include a `GET` route because I will have these routes render the `api/burgers/show.json.jbuilder View [Sample State](https://github.com/jonathan-dwight/FlavorCheck/wiki/Sample-State)
+NOTE: like does not include a `GET` route because I will have these routes render the `api/burgers/show.json.jbuilder View` [Sample State](https://github.com/jonathan-dwight/FlavorCheck/wiki/Sample-State)
 
 
