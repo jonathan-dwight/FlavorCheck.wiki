@@ -70,7 +70,7 @@
                 comment: "IT WAS LIT!!",
                 userId: 24,
                 burgerId: 2
-            }
+            },
             2: {
                 id: 2,
                 comment: "Not that good of a burger....",
