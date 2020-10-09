@@ -14,6 +14,7 @@
 * `DELETE /api/session` - log out 
 
 ### `Burgers`
+* `GET /api/burgers` - returns all burgers 
 * `GET /api/burgers/:id` - returns specific burger 
 * `POST /api/burgers` - creates a burger post
 * `PATCH /api/burgers/:id` - edits a burger post
