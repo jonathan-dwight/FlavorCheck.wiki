@@ -8,7 +8,7 @@
                 image: "http://imageurl.com/photo/mcDouble",
                 rating: 3,
                 description: "The best cheap burger",
-                location: "McDonalds",
+                restaurantId: 1,
                 authorId: "14",
             },
             2: {
@@ -17,7 +17,7 @@
                 image: "http://imageurl.com/photo/TravisScottBurger",
                 rating: 4,
                 description: "It's LIT!!",
-                location: "McDonalds",
+                restaurantId: 1,
                 authorId: "12",
             },
             3: {
@@ -26,7 +26,7 @@
                 image: "http://imageurl.com/photo/GoodBurger",
                 rating: 3,
                 description: "Welcome to Good Burger, Home of the Good Burger",
-                location: "GoodBurger",
+                restaurantId: 2,
                 authorId: "13"
             }
          },
@@ -47,6 +47,24 @@
                 email: "peter@aa.io"
             }
         },
+        followers: {
+            1: {
+                id: 1,
+                followerId: 12,
+                followeeId: 24
+            }
+        },
+        restaurant: {
+            1: {
+                id: 1,
+                name: McDonald's
+            }
+            2: {
+                id: 2,
+                name: Good Burger
+            }
+
+        }
         comments: {
             1: {
                 id: 1,
@@ -67,18 +85,12 @@
                 likerId: 25,
                 burgerId: 1
             }
-        },
-        followers: {
-            1: {
-                id: 1,
-                followerId: 12,
-                followeeId: 24
-            }
         }
     },
    ui: { loading: true / false},
    errors: {
-        login: ["Incorrect username/password combination"],
+        session: ["Incorrect username/password combination"],
+        post:["Unable to add your flavor! :(]
     },
    session: { currentUserId: 12 }
 }
