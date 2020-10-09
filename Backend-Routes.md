@@ -26,6 +26,9 @@
 * `GET /api/restaurants/:id` - returns specific restaurant
 
 
+
+
+
 # BONUS
 
 ### `Comments`
