@@ -85,7 +85,7 @@
                 burgerId: 1
             }
         }
-    },
+   },
    ui: { loading: true / false},
    errors: {
         session: ["Incorrect username/password combination"],
