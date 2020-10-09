@@ -1,7 +1,7 @@
 ```js
 {
     entities: {
-        products: {
+        burgers: {
             1: {
                 id: 1,
                 name: "McDouble w/ Big Mac Sauce",
@@ -54,17 +54,17 @@
                 followeeId: 24
             }
         },
-        restaurant: {
+        restaurants: {
             1: {
                 id: 1,
-                name: McDonald's
+                name: "McDonald's"
             }
             2: {
                 id: 2,
-                name: Good Burger
+                name: "Good Burger"
             }
 
-        }
+        },
         comments: {
             1: {
                 id: 1,
