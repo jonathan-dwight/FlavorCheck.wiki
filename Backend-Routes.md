@@ -26,7 +26,7 @@
 * `GET /api/restaurants/:id` - returns specific restaurant
 
 
-#BONUS 
+# BONUS
 
 ### `Comments`
 * `GET /api/burgers/:burger_id/comments` - retrieves all comments for specific burger
