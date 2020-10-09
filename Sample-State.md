@@ -40,7 +40,7 @@
                 id: 24,
                 username: "Jacky",
                 email: "jacky@aa.io"
-            }
+            },
             25: {
                 id: 25,
                 username: "Peter",
@@ -89,7 +89,7 @@
    ui: { loading: true / false},
    errors: {
         session: ["Incorrect username/password combination"],
-        post:["Unable to add your flavor! :(]
+        post:["Unable to add your flavor! :("]
     },
    session: { currentUserId: 12 }
 }
