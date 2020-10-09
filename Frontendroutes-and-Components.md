@@ -11,13 +11,9 @@
    BurgerIndex
    BurgerFormComponent
 
-/${restaurant}
+/restaurants/:id
    BurgerIndex
    BurgerFormComponent
-
-/burger/${burgername}/:id
-   BurgerShow
-      BurgerShowItem
 
 /${username}
    ProfileComponent
