@@ -19,10 +19,10 @@
    BurgerShow
       BurgerShowItem
 
-/user/${username}
+/${username}
    ProfileComponent
       BurgerIndex 
          BurgerIndexItem 
 
-/user/${username}/friends
+/${username}/friends
    FollowerIndex
