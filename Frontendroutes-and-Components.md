@@ -15,10 +15,10 @@
    BurgerIndex
    BurgerFormComponent
 
-/${username}
+/profile
    ProfileComponent
       BurgerIndex 
          BurgerIndexItem 
 
-/${username}/friends
+/profile/friends
    FollowerIndex
