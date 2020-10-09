@@ -20,6 +20,14 @@
 * `PATCH /api/burgers/:id` - edits a burger post
 * `DELETE /api/burgers/:id` - deletes a burger post
 
+
+### `Restaurants`
+* `GET /api/restaurants` - gets all restaurants when needed
+* `GET /api/restaurants/:id` - returns specific restaurant
+
+
+#BONUS 
+
 ### `Comments`
 * `GET /api/burgers/:burger_id/comments` - retrieves all comments for specific burger
 * `POST /api/burgers/:burger_id/comments` - post comment on specific burger
