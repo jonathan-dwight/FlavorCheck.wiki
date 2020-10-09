@@ -1,12 +1,7 @@
 ```js
 /
    Splash
-
-/login
-   SessionForm
-
-/signup
-   SessionForm
+   SessionForm - Modal for Login/Signup
 
 /home
    ChirpIndex
@@ -16,15 +11,18 @@
    BurgerIndex
    BurgerFormComponent
 
+/${restaurant}
+   BurgerIndex
+   BurgerFormComponent
+
 /burger/${burgername}/:id
    BurgerShow
       BurgerShowItem
 
 /user/${username}
    ProfileComponent
-      BurgerIndex || BurgerShow (friends burgers post - need opinion)
-         BurgerIndexItem || BurgerShowItem
-   BurgerFormComponent
+      BurgerIndex 
+         BurgerIndexItem 
 
 /user/${username}/friends
-   FriendComponent
+   FollowerIndex
