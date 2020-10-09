@@ -58,12 +58,11 @@
             1: {
                 id: 1,
                 name: "McDonald's"
-            }
+            },
             2: {
                 id: 2,
                 name: "Good Burger"
             }
-
         },
         comments: {
             1: {
