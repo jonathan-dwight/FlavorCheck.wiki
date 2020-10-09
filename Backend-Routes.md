@@ -14,7 +14,6 @@
 * `DELETE /api/session` - log out 
 
 ### `Burgers`
-* `GET /api/burgers` - returns relevant burger post that the user is following/retrieves all burgers for search feature
 * `GET /api/burgers/:id` - returns specific burger 
 * `POST /api/burgers` - creates a burger post
 * `PATCH /api/burgers/:id` - edits a burger post
