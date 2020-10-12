@@ -4,8 +4,8 @@
    SessionForm - Modal for Login/Signup
 
 /home
-   ChirpIndex
-      ChirpIndexItem
+   BurgerIndex
+      BurgerIndexItem
 
 /flavortown
    BurgerIndex
