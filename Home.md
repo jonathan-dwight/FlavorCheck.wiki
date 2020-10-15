@@ -2,7 +2,7 @@ Welcome to the FlavorCheck wiki!
 
 # FlavorCheck Design Documents
 
-FlavorCheck Live
+[FlavorCheck Live](https://flavorcheck.herokuapp.com/#/)
 
 * [MVP List](https://github.com/jonathan-dwight/FlavorCheck/wiki/MVP-List)
 * [Schema](https://github.com/jonathan-dwight/FlavorCheck/wiki/Postgres-Database-Schema)
