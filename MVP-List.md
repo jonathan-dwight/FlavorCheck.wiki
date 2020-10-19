@@ -15,7 +15,7 @@ FlavorCheck, an Untappd Clone, is a social networking application that allows it
 
 ## 4. **Burger/Post Index**
    * Users can go to Flavortown tab to view global activity page of all Burger post
-   * Burger Joint's pages will display the all the burger post for that Burger Joint
+   * Burger Joint's pages will display all the burger post for that Burger Joint
 
 ## 5. **Follow**
    * Users can follow/unfollow other users
