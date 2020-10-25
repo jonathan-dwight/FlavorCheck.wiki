@@ -11,11 +11,11 @@ FlavorCheck, an Untappd Clone, is a social networking application that allows it
 
 ## 3. **Burger Post/Burger Joint**
    * Logged in users can upload pictures and descriptions of burgers a user has eaten from the restaurant
-   * Logged in users can edit/delete post of burgers
+   * Logged in users can delete post of burgers
 
 ## 4. **Burger/Post Index**
    * Users can go to Flavortown tab to view global activity page of all Burger post
-   * Burger Joint's pages will display all the burger post for that Burger Joint
+   * Users will be able to see all the restaurants to review
 
 ## 5. **Follow**
    * Users can follow/unfollow other users
@@ -24,7 +24,7 @@ FlavorCheck, an Untappd Clone, is a social networking application that allows it
 ## 6. **Profile**
    * Displays user's activity and total number of post
    * Show number of friends
-   * Show wishlist of burgers
+   * Users will be allowed to update profile pictures
 
 ## 7. **Production README.md**
 
